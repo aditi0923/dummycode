@@ -1,0 +1,16 @@
+body, html{
+   height: 100%;
+   
+}
+
+
+
+h2 {
+    border: 2px solid red;
+    margin: 20px ;
+    text-align: center;
+}
+
+table{
+    margin: auto;
+}
